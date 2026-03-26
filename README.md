@@ -1,4 +1,4 @@
-# CS3500 Assignment 6: Calendar (Part 3)
+# Calendar (Part 3)
 
 ## Authors
 
@@ -8,7 +8,7 @@ Dreshta Boghra & Aaron Zhou
 
 ## Intro
 
-In Assignment 5, we completed the implementations of the model and controller for the calendar. But
+Before, we completed the implementations of the model and controller for the calendar. But
 now that we must implement a GUI for the entire program, we must focus on implementing the elements
 that connect the controller and the view together.
 
